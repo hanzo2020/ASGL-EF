@@ -1,0 +1,597 @@
+Start training...
+Epoch: 0, Train Loss: 16.287934, F1: 0.4971
+Epoch: 0, Valid Loss: 17.625549, F1: 0.0455, TP: 4
+Epoch: 0, test F1: 0.0231, ACC: 0.7183, AUROC: 0.6453, AUPRC: 0.4201, TP: 2
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch000
+Epoch: 1, Train Loss: 18.810632, F1: 0.4212
+Epoch: 1, Valid Loss: 21.941663, F1: 0.4442, TP: 171
+Epoch: 1, test F1: 0.4436, ACC: 0.2850, AUROC: 0.5957, AUPRC: 0.3822, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch001
+Epoch: 2, Train Loss: 23.304342, F1: 0.4446
+Epoch: 2, Valid Loss: 24.604496, F1: 0.0000, TP: 0
+Epoch: 2, test F1: 0.0000, ACC: 0.7150, AUROC: 0.6904, AUPRC: 0.4903, TP: 0
+Epoch: 3, Train Loss: 24.559553, F1: 0.0000
+Epoch: 3, Valid Loss: 30.716984, F1: 0.4442, TP: 171
+Epoch: 3, test F1: 0.4436, ACC: 0.2850, AUROC: 0.6023, AUPRC: 0.4054, TP: 171
+Epoch: 4, Train Loss: 31.457616, F1: 0.4446
+Epoch: 4, Valid Loss: 24.381101, F1: 0.0000, TP: 0
+Epoch: 4, test F1: 0.0000, ACC: 0.7150, AUROC: 0.7205, AUPRC: 0.5346, TP: 0
+Epoch: 5, Train Loss: 24.291715, F1: 0.0039
+Epoch: 5, Valid Loss: 30.429984, F1: 0.4442, TP: 171
+Epoch: 5, test F1: 0.4436, ACC: 0.2850, AUROC: 0.6688, AUPRC: 0.4818, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch005
+Epoch: 6, Train Loss: 31.028909, F1: 0.4446
+Epoch: 6, Valid Loss: 23.974174, F1: 0.0000, TP: 0
+Epoch: 6, test F1: 0.0000, ACC: 0.7150, AUROC: 0.7604, AUPRC: 0.6078, TP: 0
+Epoch: 7, Train Loss: 23.950842, F1: 0.0039
+Epoch: 7, Valid Loss: 29.910783, F1: 0.4442, TP: 171
+Epoch: 7, test F1: 0.4436, ACC: 0.2850, AUROC: 0.7422, AUPRC: 0.5866, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch007
+Epoch: 8, Train Loss: 30.437146, F1: 0.4446
+Epoch: 8, Valid Loss: 23.480838, F1: 0.0000, TP: 0
+Epoch: 8, test F1: 0.0000, ACC: 0.7150, AUROC: 0.7972, AUPRC: 0.6682, TP: 0
+Epoch: 9, Train Loss: 23.454978, F1: 0.0000
+Epoch: 9, Valid Loss: 29.320289, F1: 0.4442, TP: 171
+Epoch: 9, test F1: 0.4436, ACC: 0.2850, AUROC: 0.7950, AUPRC: 0.6613, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch009
+Epoch: 10, Train Loss: 29.793457, F1: 0.4446
+Epoch: 10, Valid Loss: 22.983561, F1: 0.0116, TP: 1
+Epoch: 10, test F1: 0.0231, ACC: 0.7183, AUROC: 0.8251, AUPRC: 0.7093, TP: 2
+Epoch: 11, Train Loss: 22.994419, F1: 0.0039
+Epoch: 11, Valid Loss: 28.662735, F1: 0.4442, TP: 171
+Epoch: 11, test F1: 0.4436, ACC: 0.2850, AUROC: 0.8267, AUPRC: 0.7093, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch011
+Epoch: 12, Train Loss: 29.147801, F1: 0.4446
+Epoch: 12, Valid Loss: 22.472680, F1: 0.0345, TP: 3
+Epoch: 12, test F1: 0.0231, ACC: 0.7183, AUROC: 0.8453, AUPRC: 0.7391, TP: 2
+Epoch: 13, Train Loss: 22.524458, F1: 0.0116
+Epoch: 13, Valid Loss: 27.995442, F1: 0.4442, TP: 171
+Epoch: 13, test F1: 0.4436, ACC: 0.2850, AUROC: 0.8438, AUPRC: 0.7324, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch013
+Epoch: 14, Train Loss: 28.472252, F1: 0.4446
+Epoch: 14, Valid Loss: 21.969851, F1: 0.0345, TP: 3
+Epoch: 14, test F1: 0.0231, ACC: 0.7183, AUROC: 0.8568, AUPRC: 0.7563, TP: 2
+Epoch: 15, Train Loss: 22.067310, F1: 0.0231
+Epoch: 15, Valid Loss: 27.350557, F1: 0.4442, TP: 171
+Epoch: 15, test F1: 0.4436, ACC: 0.2850, AUROC: 0.8554, AUPRC: 0.7534, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch015
+Epoch: 16, Train Loss: 27.738691, F1: 0.4446
+Epoch: 16, Valid Loss: 21.470063, F1: 0.0345, TP: 3
+Epoch: 16, test F1: 0.0231, ACC: 0.7183, AUROC: 0.8629, AUPRC: 0.7672, TP: 2
+Epoch: 17, Train Loss: 21.676237, F1: 0.0269
+Epoch: 17, Valid Loss: 26.652742, F1: 0.4442, TP: 171
+Epoch: 17, test F1: 0.4436, ACC: 0.2850, AUROC: 0.8619, AUPRC: 0.7619, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch017
+Epoch: 18, Train Loss: 27.143872, F1: 0.4446
+Epoch: 18, Valid Loss: 21.053474, F1: 0.0457, TP: 4
+Epoch: 18, test F1: 0.0787, ACC: 0.7267, AUROC: 0.8701, AUPRC: 0.7774, TP: 7
+Epoch: 19, Train Loss: 21.361823, F1: 0.0382
+Epoch: 19, Valid Loss: 25.952181, F1: 0.4442, TP: 171
+Epoch: 19, test F1: 0.4436, ACC: 0.2850, AUROC: 0.8678, AUPRC: 0.7699, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch019
+Epoch: 20, Train Loss: 26.497469, F1: 0.4446
+Epoch: 20, Valid Loss: 20.653634, F1: 0.0678, TP: 6
+Epoch: 20, test F1: 0.0894, ACC: 0.7283, AUROC: 0.8757, AUPRC: 0.7857, TP: 8
+Epoch: 21, Train Loss: 21.034925, F1: 0.0604
+Epoch: 21, Valid Loss: 25.344803, F1: 0.4442, TP: 171
+Epoch: 21, test F1: 0.4436, ACC: 0.2850, AUROC: 0.8744, AUPRC: 0.7764, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch021
+Epoch: 22, Train Loss: 25.836863, F1: 0.4446
+Epoch: 22, Valid Loss: 20.290008, F1: 0.1514, TP: 14
+Epoch: 22, test F1: 0.1105, ACC: 0.7317, AUROC: 0.8808, AUPRC: 0.7923, TP: 10
+Epoch: 23, Train Loss: 20.715313, F1: 0.0857
+Epoch: 23, Valid Loss: 24.673049, F1: 0.4442, TP: 171
+Epoch: 23, test F1: 0.4436, ACC: 0.2850, AUROC: 0.8804, AUPRC: 0.7846, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch023
+Epoch: 24, Train Loss: 25.115936, F1: 0.4454
+Epoch: 24, Valid Loss: 19.872308, F1: 0.1990, TP: 19
+Epoch: 24, test F1: 0.1311, ACC: 0.7350, AUROC: 0.8863, AUPRC: 0.7999, TP: 12
+Epoch: 25, Train Loss: 20.423043, F1: 0.1204
+Epoch: 25, Valid Loss: 24.121078, F1: 0.4465, TP: 171
+Epoch: 25, test F1: 0.4453, ACC: 0.2900, AUROC: 0.8857, AUPRC: 0.7918, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch025
+Epoch: 26, Train Loss: 24.581337, F1: 0.4493
+Epoch: 26, Valid Loss: 19.544610, F1: 0.2176, TP: 21
+Epoch: 26, test F1: 0.1809, ACC: 0.7433, AUROC: 0.8917, AUPRC: 0.8067, TP: 17
+Epoch: 27, Train Loss: 19.994227, F1: 0.1676
+Epoch: 27, Valid Loss: 23.571854, F1: 0.4548, TP: 171
+Epoch: 27, test F1: 0.4500, ACC: 0.3033, AUROC: 0.8920, AUPRC: 0.8003, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch027
+Epoch: 28, Train Loss: 24.012329, F1: 0.4584
+Epoch: 28, Valid Loss: 19.249401, F1: 0.3054, TP: 31
+Epoch: 28, test F1: 0.2371, ACC: 0.7533, AUROC: 0.8952, AUPRC: 0.8115, TP: 23
+Epoch: 29, Train Loss: 19.664594, F1: 0.2601
+Epoch: 29, Valid Loss: 23.143198, F1: 0.4615, TP: 171
+Epoch: 29, test F1: 0.4603, ACC: 0.3317, AUROC: 0.8959, AUPRC: 0.8068, TP: 171
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch029
+Epoch: 30, Train Loss: 23.585862, F1: 0.4684
+Epoch: 30, Valid Loss: 18.989579, F1: 0.3738, TP: 40
+Epoch: 30, test F1: 0.2727, ACC: 0.7600, AUROC: 0.8978, AUPRC: 0.8165, TP: 27
+Epoch: 31, Train Loss: 19.398102, F1: 0.2947
+Epoch: 31, Valid Loss: 22.728152, F1: 0.4777, TP: 171
+Epoch: 31, test F1: 0.4677, ACC: 0.3550, AUROC: 0.9006, AUPRC: 0.8145, TP: 170
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch031
+Epoch: 32, Train Loss: 23.108746, F1: 0.4827
+Epoch: 32, Valid Loss: 18.784366, F1: 0.4182, TP: 46
+Epoch: 32, test F1: 0.3774, ACC: 0.7800, AUROC: 0.9003, AUPRC: 0.8202, TP: 40
+Epoch: 33, Train Loss: 19.056242, F1: 0.3677
+Epoch: 33, Valid Loss: 20.746862, F1: 0.5198, TP: 171
+Epoch: 33, test F1: 0.5201, ACC: 0.4833, AUROC: 0.9048, AUPRC: 0.8221, TP: 168
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch033
+Epoch: 34, Train Loss: 21.063765, F1: 0.5281
+Epoch: 34, Valid Loss: 14.982175, F1: 0.6039, TP: 77
+Epoch: 34, test F1: 0.5388, ACC: 0.8117, AUROC: 0.9066, AUPRC: 0.8292, TP: 66
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch034
+Epoch: 35, Train Loss: 15.447044, F1: 0.5367
+Epoch: 35, Valid Loss: 14.876268, F1: 0.6751, TP: 160
+Epoch: 35, test F1: 0.6915, ACC: 0.7650, AUROC: 0.9095, AUPRC: 0.8299, TP: 158
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch035
+Epoch: 36, Train Loss: 15.095141, F1: 0.6918
+Epoch: 36, Valid Loss: 9.913318, F1: 0.7732, TP: 121
+Epoch: 36, test F1: 0.7205, ACC: 0.8617, AUROC: 0.9129, AUPRC: 0.8358, TP: 107
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch036
+Epoch: 37, Train Loss: 10.059475, F1: 0.7285
+Epoch: 37, Valid Loss: 10.348507, F1: 0.7775, TP: 145
+Epoch: 37, test F1: 0.7446, ACC: 0.8433, AUROC: 0.9138, AUPRC: 0.8382, TP: 137
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch037
+Epoch: 38, Train Loss: 10.385807, F1: 0.7660
+Epoch: 38, Valid Loss: 9.011307, F1: 0.8012, TP: 133
+Epoch: 38, test F1: 0.7453, ACC: 0.8633, AUROC: 0.9157, AUPRC: 0.8424, TP: 120
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch038
+Epoch: 39, Train Loss: 8.922520, F1: 0.7661
+Epoch: 39, Valid Loss: 9.115622, F1: 0.7781, TP: 142
+Epoch: 39, test F1: 0.7493, ACC: 0.8483, AUROC: 0.9149, AUPRC: 0.8431, TP: 136
+Epoch: 40, Train Loss: 8.929570, F1: 0.7739
+Epoch: 40, Valid Loss: 8.430706, F1: 0.7768, TP: 134
+Epoch: 40, test F1: 0.7485, ACC: 0.8567, AUROC: 0.9151, AUPRC: 0.8446, TP: 128
+Epoch: 41, Train Loss: 8.269154, F1: 0.7833
+Epoch: 41, Valid Loss: 8.503947, F1: 0.7757, TP: 147
+Epoch: 41, test F1: 0.7553, ACC: 0.8467, AUROC: 0.9138, AUPRC: 0.8449, TP: 142
+Epoch: 42, Train Loss: 8.294657, F1: 0.7805
+Epoch: 42, Valid Loss: 8.015050, F1: 0.7794, TP: 136
+Epoch: 42, test F1: 0.7566, ACC: 0.8617, AUROC: 0.9142, AUPRC: 0.8454, TP: 129
+Epoch: 43, Train Loss: 7.884258, F1: 0.7898
+Epoch: 43, Valid Loss: 8.323427, F1: 0.7329, TP: 155
+Epoch: 43, test F1: 0.7206, ACC: 0.8100, AUROC: 0.9110, AUPRC: 0.8422, TP: 147
+Epoch: 44, Train Loss: 8.161146, F1: 0.7620
+Epoch: 44, Valid Loss: 7.809768, F1: 0.7653, TP: 119
+Epoch: 44, test F1: 0.7327, ACC: 0.8650, AUROC: 0.9125, AUPRC: 0.8438, TP: 111
+Epoch: 45, Train Loss: 7.684146, F1: 0.7579
+Epoch: 45, Valid Loss: 9.251370, F1: 0.5743, TP: 170
+Epoch: 45, test F1: 0.5794, ACC: 0.5983, AUROC: 0.9132, AUPRC: 0.8454, TP: 166
+Epoch: 46, Train Loss: 8.968712, F1: 0.6013
+Epoch: 46, Valid Loss: 10.525276, F1: 0.2083, TP: 20
+Epoch: 46, test F1: 0.1809, ACC: 0.7433, AUROC: 0.9184, AUPRC: 0.8504, TP: 17
+Epoch: 47, Train Loss: 10.556053, F1: 0.2723
+Epoch: 47, Valid Loss: 24.258302, F1: 0.4442, TP: 171
+Epoch: 47, test F1: 0.4436, ACC: 0.2850, AUROC: 0.9135, AUPRC: 0.8431, TP: 171
+Epoch: 48, Train Loss: 23.773190, F1: 0.4446
+Epoch: 48, Valid Loss: 17.910553, F1: 0.0231, TP: 2
+Epoch: 48, test F1: 0.0568, ACC: 0.7233, AUROC: 0.9233, AUPRC: 0.8549, TP: 5
+Epoch: 49, Train Loss: 18.277719, F1: 0.0382
+Epoch: 49, Valid Loss: 22.759531, F1: 0.4442, TP: 171
+Epoch: 49, test F1: 0.4436, ACC: 0.2850, AUROC: 0.9184, AUPRC: 0.8455, TP: 171
+Epoch: 50, Train Loss: 22.300576, F1: 0.4462
+Epoch: 50, Valid Loss: 17.702797, F1: 0.2268, TP: 22
+Epoch: 50, test F1: 0.1905, ACC: 0.7450, AUROC: 0.9248, AUPRC: 0.8564, TP: 18
+Epoch: 51, Train Loss: 17.845130, F1: 0.2606
+Epoch: 51, Valid Loss: 21.529438, F1: 0.4865, TP: 171
+Epoch: 51, test F1: 0.4900, ACC: 0.4067, AUROC: 0.9229, AUPRC: 0.8515, TP: 171
+Epoch: 52, Train Loss: 21.308149, F1: 0.4966
+Epoch: 52, Valid Loss: 17.555593, F1: 0.5169, TP: 61
+Epoch: 52, test F1: 0.4758, ACC: 0.8017, AUROC: 0.9268, AUPRC: 0.8582, TP: 54
+Epoch: 53, Train Loss: 17.566437, F1: 0.4604
+Epoch: 53, Valid Loss: 16.066570, F1: 0.6627, TP: 166
+Epoch: 53, test F1: 0.6894, ACC: 0.7567, AUROC: 0.9248, AUPRC: 0.8554, TP: 162
+Epoch: 54, Train Loss: 15.885872, F1: 0.6653
+Epoch: 54, Valid Loss: 9.851722, F1: 0.7697, TP: 117
+Epoch: 54, test F1: 0.7432, ACC: 0.8733, AUROC: 0.9304, AUPRC: 0.8628, TP: 110
+Epoch: 55, Train Loss: 9.268336, F1: 0.7585
+Epoch: 55, Valid Loss: 9.661013, F1: 0.7849, TP: 135
+Epoch: 55, test F1: 0.7710, ACC: 0.8683, AUROC: 0.9276, AUPRC: 0.8619, TP: 133
+Epoch: 56, Train Loss: 8.906277, F1: 0.8026
+Epoch: 56, Valid Loss: 8.326691, F1: 0.7988, TP: 133
+Epoch: 56, test F1: 0.7622, ACC: 0.8700, AUROC: 0.9288, AUPRC: 0.8642, TP: 125
+Epoch: 57, Train Loss: 7.505882, F1: 0.8125
+Epoch: 57, Valid Loss: 8.338318, F1: 0.7749, TP: 136
+Epoch: 57, test F1: 0.7753, ACC: 0.8667, AUROC: 0.9264, AUPRC: 0.8629, TP: 138
+Epoch: 58, Train Loss: 7.514435, F1: 0.8205
+Epoch: 58, Valid Loss: 7.949998, F1: 0.7806, TP: 137
+Epoch: 58, test F1: 0.7863, ACC: 0.8750, AUROC: 0.9261, AUPRC: 0.8619, TP: 138
+Epoch: 59, Train Loss: 7.148846, F1: 0.8275
+Epoch: 59, Valid Loss: 7.862679, F1: 0.7797, TP: 138
+Epoch: 59, test F1: 0.7886, ACC: 0.8767, AUROC: 0.9261, AUPRC: 0.8636, TP: 138
+Epoch: 60, Train Loss: 7.039892, F1: 0.8292
+Epoch: 60, Valid Loss: 7.681822, F1: 0.7851, TP: 137
+Epoch: 60, test F1: 0.7841, ACC: 0.8733, AUROC: 0.9265, AUPRC: 0.8641, TP: 138
+Epoch: 61, Train Loss: 6.873607, F1: 0.8314
+Epoch: 61, Valid Loss: 7.666823, F1: 0.7778, TP: 140
+Epoch: 61, test F1: 0.7629, ACC: 0.8550, AUROC: 0.9257, AUPRC: 0.8629, TP: 140
+Epoch: 62, Train Loss: 6.821794, F1: 0.8329
+Epoch: 62, Valid Loss: 7.509173, F1: 0.7908, TP: 138
+Epoch: 62, test F1: 0.7697, ACC: 0.8633, AUROC: 0.9267, AUPRC: 0.8644, TP: 137
+Epoch: 63, Train Loss: 6.725968, F1: 0.8275
+Epoch: 63, Valid Loss: 7.594100, F1: 0.7676, TP: 142
+Epoch: 63, test F1: 0.7622, ACC: 0.8533, AUROC: 0.9284, AUPRC: 0.8673, TP: 141
+Epoch: 64, Train Loss: 6.693209, F1: 0.8504
+Epoch: 64, Valid Loss: 7.348612, F1: 0.7977, TP: 138
+Epoch: 64, test F1: 0.7749, ACC: 0.8683, AUROC: 0.9276, AUPRC: 0.8670, TP: 136
+Epoch: 65, Train Loss: 6.437233, F1: 0.8358
+Epoch: 65, Valid Loss: 7.533621, F1: 0.7745, TP: 146
+Epoch: 65, test F1: 0.7546, ACC: 0.8450, AUROC: 0.9262, AUPRC: 0.8643, TP: 143
+Epoch: 66, Train Loss: 6.583643, F1: 0.8421
+Epoch: 66, Valid Loss: 7.185718, F1: 0.8000, TP: 136
+Epoch: 66, test F1: 0.7801, ACC: 0.8750, AUROC: 0.9280, AUPRC: 0.8691, TP: 133
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch066
+Epoch: 67, Train Loss: 6.286952, F1: 0.8444
+Epoch: 67, Valid Loss: 7.509308, F1: 0.7740, TP: 149
+Epoch: 67, test F1: 0.7572, ACC: 0.8450, AUROC: 0.9257, AUPRC: 0.8674, TP: 145
+Epoch: 68, Train Loss: 6.586546, F1: 0.8248
+Epoch: 68, Valid Loss: 7.167362, F1: 0.8024, TP: 134
+Epoch: 68, test F1: 0.7744, ACC: 0.8767, AUROC: 0.9301, AUPRC: 0.8733, TP: 127
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch068
+Epoch: 69, Train Loss: 6.262121, F1: 0.8245
+Epoch: 69, Valid Loss: 7.852575, F1: 0.6968, TP: 154
+Epoch: 69, test F1: 0.7264, ACC: 0.8017, AUROC: 0.9279, AUPRC: 0.8703, TP: 158
+Epoch: 70, Train Loss: 6.841716, F1: 0.7702
+Epoch: 70, Valid Loss: 7.392685, F1: 0.7525, TP: 114
+Epoch: 70, test F1: 0.7467, ACC: 0.8733, AUROC: 0.9298, AUPRC: 0.8734, TP: 112
+Epoch: 71, Train Loss: 6.526517, F1: 0.7708
+Epoch: 71, Valid Loss: 8.860720, F1: 0.6179, TP: 169
+Epoch: 71, test F1: 0.6320, ACC: 0.6817, AUROC: 0.9275, AUPRC: 0.8713, TP: 164
+Epoch: 72, Train Loss: 7.835524, F1: 0.6589
+Epoch: 72, Valid Loss: 8.653039, F1: 0.6667, TP: 88
+Epoch: 72, test F1: 0.6360, ACC: 0.8417, AUROC: 0.9311, AUPRC: 0.8740, TP: 83
+Epoch: 73, Train Loss: 7.907647, F1: 0.5932
+Epoch: 73, Valid Loss: 12.680359, F1: 0.4993, TP: 171
+Epoch: 73, test F1: 0.5097, ACC: 0.4550, AUROC: 0.9237, AUPRC: 0.8647, TP: 170
+Epoch: 74, Train Loss: 11.608545, F1: 0.5248
+Epoch: 74, Valid Loss: 14.195199, F1: 0.2626, TP: 26
+Epoch: 74, test F1: 0.2371, ACC: 0.7533, AUROC: 0.9311, AUPRC: 0.8725, TP: 23
+Epoch: 75, Train Loss: 13.909183, F1: 0.2606
+Epoch: 75, Valid Loss: 22.224890, F1: 0.4442, TP: 171
+Epoch: 75, test F1: 0.4436, ACC: 0.2850, AUROC: 0.9227, AUPRC: 0.8620, TP: 171
+Epoch: 76, Train Loss: 21.333394, F1: 0.4468
+Epoch: 76, Valid Loss: 17.052282, F1: 0.3462, TP: 36
+Epoch: 76, test F1: 0.2551, ACC: 0.7567, AUROC: 0.9306, AUPRC: 0.8682, TP: 25
+Epoch: 77, Train Loss: 16.895997, F1: 0.2867
+Epoch: 77, Valid Loss: 20.951242, F1: 0.5067, TP: 171
+Epoch: 77, test F1: 0.5104, ACC: 0.4533, AUROC: 0.9275, AUPRC: 0.8663, TP: 171
+Epoch: 78, Train Loss: 20.274659, F1: 0.5104
+Epoch: 78, Valid Loss: 15.905466, F1: 0.5863, TP: 73
+Epoch: 78, test F1: 0.5820, ACC: 0.8300, AUROC: 0.9328, AUPRC: 0.8719, TP: 71
+Epoch: 79, Train Loss: 15.130047, F1: 0.5341
+Epoch: 79, Valid Loss: 13.865746, F1: 0.7290, TP: 152
+Epoch: 79, test F1: 0.7458, ACC: 0.8250, AUROC: 0.9301, AUPRC: 0.8679, TP: 154
+Epoch: 80, Train Loss: 12.570551, F1: 0.7312
+Epoch: 80, Valid Loss: 9.170398, F1: 0.7622, TP: 117
+Epoch: 80, test F1: 0.7687, ACC: 0.8817, AUROC: 0.9323, AUPRC: 0.8736, TP: 118
+Epoch: 81, Train Loss: 7.246816, F1: 0.8113
+Epoch: 81, Valid Loss: 9.121439, F1: 0.7952, TP: 132
+Epoch: 81, test F1: 0.7688, ACC: 0.8717, AUROC: 0.9269, AUPRC: 0.8688, TP: 128
+Epoch: 82, Train Loss: 7.127297, F1: 0.8577
+Epoch: 82, Valid Loss: 8.028198, F1: 0.7791, TP: 134
+Epoch: 82, test F1: 0.7826, ACC: 0.8750, AUROC: 0.9318, AUPRC: 0.8750, TP: 135
+Epoch: 83, Train Loss: 6.145514, F1: 0.8645
+Epoch: 83, Valid Loss: 8.162427, F1: 0.7940, TP: 133
+Epoch: 83, test F1: 0.7784, ACC: 0.8767, AUROC: 0.9268, AUPRC: 0.8702, TP: 130
+Epoch: 84, Train Loss: 6.139189, F1: 0.8709
+Epoch: 84, Valid Loss: 7.761508, F1: 0.7829, TP: 137
+Epoch: 84, test F1: 0.7853, ACC: 0.8733, AUROC: 0.9291, AUPRC: 0.8714, TP: 139
+Epoch: 85, Train Loss: 6.052280, F1: 0.8754
+Epoch: 85, Valid Loss: 7.722061, F1: 0.7849, TP: 135
+Epoch: 85, test F1: 0.7794, ACC: 0.8717, AUROC: 0.9304, AUPRC: 0.8739, TP: 136
+Epoch: 86, Train Loss: 5.887024, F1: 0.8767
+Epoch: 86, Valid Loss: 7.648553, F1: 0.7906, TP: 134
+Epoch: 86, test F1: 0.7781, ACC: 0.8717, AUROC: 0.9294, AUPRC: 0.8733, TP: 135
+Epoch: 87, Train Loss: 5.869728, F1: 0.8690
+Epoch: 87, Valid Loss: 7.656902, F1: 0.7886, TP: 138
+Epoch: 87, test F1: 0.7831, ACC: 0.8717, AUROC: 0.9311, AUPRC: 0.8750, TP: 139
+Epoch: 88, Train Loss: 5.835814, F1: 0.8867
+Epoch: 88, Valid Loss: 7.541729, F1: 0.7859, TP: 134
+Epoch: 88, test F1: 0.7781, ACC: 0.8717, AUROC: 0.9304, AUPRC: 0.8748, TP: 135
+Epoch: 89, Train Loss: 5.634867, F1: 0.8913
+Epoch: 89, Valid Loss: 7.498032, F1: 0.7863, TP: 138
+Epoch: 89, test F1: 0.7806, ACC: 0.8717, AUROC: 0.9298, AUPRC: 0.8755, TP: 137
+Epoch: 90, Train Loss: 5.627000, F1: 0.8874
+Epoch: 90, Valid Loss: 7.398873, F1: 0.7895, TP: 135
+Epoch: 90, test F1: 0.7781, ACC: 0.8717, AUROC: 0.9300, AUPRC: 0.8752, TP: 135
+Epoch: 91, Train Loss: 5.578675, F1: 0.8874
+Epoch: 91, Valid Loss: 7.453730, F1: 0.7784, TP: 137
+Epoch: 91, test F1: 0.7853, ACC: 0.8733, AUROC: 0.9298, AUPRC: 0.8749, TP: 139
+Epoch: 92, Train Loss: 5.583509, F1: 0.8850
+Epoch: 92, Valid Loss: 7.409538, F1: 0.7806, TP: 137
+Epoch: 92, test F1: 0.7809, ACC: 0.8700, AUROC: 0.9283, AUPRC: 0.8732, TP: 139
+Epoch: 93, Train Loss: 5.517882, F1: 0.8910
+Epoch: 93, Valid Loss: 7.405831, F1: 0.7988, TP: 135
+Epoch: 93, test F1: 0.7768, ACC: 0.8717, AUROC: 0.9302, AUPRC: 0.8760, TP: 134
+Epoch: 94, Train Loss: 5.435535, F1: 0.8828
+Epoch: 94, Valid Loss: 7.455163, F1: 0.7819, TP: 138
+Epoch: 94, test F1: 0.7765, ACC: 0.8667, AUROC: 0.9304, AUPRC: 0.8767, TP: 139
+Epoch: 95, Train Loss: 5.516076, F1: 0.8927
+Epoch: 95, Valid Loss: 7.385325, F1: 0.7798, TP: 131
+Epoch: 95, test F1: 0.7826, ACC: 0.8750, AUROC: 0.9298, AUPRC: 0.8769, TP: 135
+Epoch: 96, Train Loss: 5.375694, F1: 0.8913
+Epoch: 96, Valid Loss: 7.343577, F1: 0.7816, TP: 136
+Epoch: 96, test F1: 0.7775, ACC: 0.8683, AUROC: 0.9297, AUPRC: 0.8751, TP: 138
+Epoch: 97, Train Loss: 5.368684, F1: 0.8940
+Epoch: 97, Valid Loss: 7.296686, F1: 0.7829, TP: 137
+Epoch: 97, test F1: 0.7843, ACC: 0.8717, AUROC: 0.9322, AUPRC: 0.8776, TP: 140
+Epoch: 98, Train Loss: 5.309750, F1: 0.8925
+Epoch: 98, Valid Loss: 7.388180, F1: 0.7870, TP: 133
+Epoch: 98, test F1: 0.7813, ACC: 0.8750, AUROC: 0.9306, AUPRC: 0.8777, TP: 134
+Epoch: 99, Train Loss: 5.282997, F1: 0.8986
+Epoch: 99, Valid Loss: 7.228570, F1: 0.7762, TP: 137
+Epoch: 99, test F1: 0.7744, ACC: 0.8650, AUROC: 0.9324, AUPRC: 0.8783, TP: 139
+Epoch: 100, Train Loss: 5.292530, F1: 0.9029
+Epoch: 100, Valid Loss: 7.228319, F1: 0.7718, TP: 137
+Epoch: 100, test F1: 0.7762, ACC: 0.8683, AUROC: 0.9312, AUPRC: 0.8775, TP: 137
+Epoch: 101, Train Loss: 5.222493, F1: 0.9064
+Epoch: 101, Valid Loss: 7.286340, F1: 0.7816, TP: 136
+Epoch: 101, test F1: 0.7710, ACC: 0.8683, AUROC: 0.9304, AUPRC: 0.8774, TP: 133
+Epoch: 102, Train Loss: 5.187897, F1: 0.9067
+Epoch: 102, Valid Loss: 7.230366, F1: 0.7849, TP: 135
+Epoch: 102, test F1: 0.7884, ACC: 0.8783, AUROC: 0.9318, AUPRC: 0.8777, TP: 136
+Epoch: 103, Train Loss: 5.101025, F1: 0.9018
+Epoch: 103, Valid Loss: 7.257853, F1: 0.7812, TP: 141
+Epoch: 103, test F1: 0.7772, ACC: 0.8633, AUROC: 0.9311, AUPRC: 0.8775, TP: 143
+Epoch: 104, Train Loss: 5.143312, F1: 0.9074
+Epoch: 104, Valid Loss: 7.162712, F1: 0.7803, TP: 135
+Epoch: 104, test F1: 0.7886, ACC: 0.8767, AUROC: 0.9318, AUPRC: 0.8789, TP: 138
+Epoch: 105, Train Loss: 5.041767, F1: 0.9085
+Epoch: 105, Valid Loss: 7.381213, F1: 0.7809, TP: 139
+Epoch: 105, test F1: 0.7744, ACC: 0.8650, AUROC: 0.9297, AUPRC: 0.8762, TP: 139
+Epoch: 106, Train Loss: 5.162492, F1: 0.9053
+Epoch: 106, Valid Loss: 7.131531, F1: 0.7872, TP: 135
+Epoch: 106, test F1: 0.7803, ACC: 0.8733, AUROC: 0.9328, AUPRC: 0.8793, TP: 135
+Epoch: 107, Train Loss: 5.053925, F1: 0.9058
+Epoch: 107, Valid Loss: 7.366468, F1: 0.7843, TP: 140
+Epoch: 107, test F1: 0.7799, ACC: 0.8683, AUROC: 0.9291, AUPRC: 0.8759, TP: 140
+Epoch: 108, Train Loss: 5.132759, F1: 0.9001
+Epoch: 108, Valid Loss: 7.160409, F1: 0.7824, TP: 133
+Epoch: 108, test F1: 0.7874, ACC: 0.8767, AUROC: 0.9317, AUPRC: 0.8789, TP: 137
+Epoch: 109, Train Loss: 5.005674, F1: 0.9063
+Epoch: 109, Valid Loss: 7.425157, F1: 0.7713, TP: 145
+Epoch: 109, test F1: 0.7713, ACC: 0.8567, AUROC: 0.9298, AUPRC: 0.8757, TP: 145
+Epoch: 110, Train Loss: 5.115341, F1: 0.9016
+Epoch: 110, Valid Loss: 7.237406, F1: 0.7879, TP: 130
+Epoch: 110, test F1: 0.7831, ACC: 0.8800, AUROC: 0.9312, AUPRC: 0.8783, TP: 130
+Epoch: 111, Train Loss: 4.978541, F1: 0.8968
+Epoch: 111, Valid Loss: 7.521843, F1: 0.7586, TP: 143
+Epoch: 111, test F1: 0.7513, ACC: 0.8400, AUROC: 0.9302, AUPRC: 0.8762, TP: 145
+Epoch: 112, Train Loss: 5.158626, F1: 0.8885
+Epoch: 112, Valid Loss: 7.254893, F1: 0.8037, TP: 131
+Epoch: 112, test F1: 0.7877, ACC: 0.8850, AUROC: 0.9292, AUPRC: 0.8746, TP: 128
+Epoch: 113, Train Loss: 4.878296, F1: 0.9005
+Epoch: 113, Valid Loss: 7.594382, F1: 0.7533, TP: 142
+Epoch: 113, test F1: 0.7632, ACC: 0.8500, AUROC: 0.9293, AUPRC: 0.8739, TP: 145
+Epoch: 114, Train Loss: 5.104233, F1: 0.8943
+Epoch: 114, Valid Loss: 7.167016, F1: 0.8000, TP: 132
+Epoch: 114, test F1: 0.7917, ACC: 0.8833, AUROC: 0.9322, AUPRC: 0.8785, TP: 133
+Epoch: 115, Train Loss: 4.847957, F1: 0.8969
+Epoch: 115, Valid Loss: 7.733991, F1: 0.7622, TP: 141
+Epoch: 115, test F1: 0.7738, ACC: 0.8617, AUROC: 0.9280, AUPRC: 0.8736, TP: 142
+Epoch: 116, Train Loss: 5.123592, F1: 0.8875
+Epoch: 116, Valid Loss: 7.285753, F1: 0.8073, TP: 132
+Epoch: 116, test F1: 0.7939, ACC: 0.8867, AUROC: 0.9329, AUPRC: 0.8790, TP: 131
+best epoch, save to outs/Pan_train/ASER/ASER_best.pkl
+[INFO] Loaded 19254 gene names from data/Gene-Name-19255.txt
+Saved ASER analysis figures with prefix outs/Pan_train/ASER/analysis/pan_epoch116
+Epoch: 117, Train Loss: 4.876573, F1: 0.8898
+Epoch: 117, Valid Loss: 7.751045, F1: 0.7539, TP: 144
+Epoch: 117, test F1: 0.7481, ACC: 0.8383, AUROC: 0.9281, AUPRC: 0.8747, TP: 144
+Epoch: 118, Train Loss: 5.200946, F1: 0.8763
+Epoch: 118, Valid Loss: 7.303811, F1: 0.8062, TP: 131
+Epoch: 118, test F1: 0.7855, ACC: 0.8817, AUROC: 0.9333, AUPRC: 0.8798, TP: 130
+Epoch: 119, Train Loss: 4.865185, F1: 0.8803
+Epoch: 119, Valid Loss: 7.869897, F1: 0.7423, TP: 144
+Epoch: 119, test F1: 0.7424, ACC: 0.8300, AUROC: 0.9288, AUPRC: 0.8732, TP: 147
+Epoch: 120, Train Loss: 5.276950, F1: 0.8699
+Epoch: 120, Valid Loss: 7.344935, F1: 0.8025, TP: 130
+Epoch: 120, test F1: 0.7829, ACC: 0.8817, AUROC: 0.9344, AUPRC: 0.8813, TP: 128
+Epoch: 121, Train Loss: 4.839834, F1: 0.8971
+Epoch: 121, Valid Loss: 7.881265, F1: 0.7581, TP: 141
+Epoch: 121, test F1: 0.7562, ACC: 0.8517, AUROC: 0.9270, AUPRC: 0.8724, TP: 138
+Epoch: 122, Train Loss: 5.177806, F1: 0.8761
+Epoch: 122, Valid Loss: 7.419785, F1: 0.8012, TP: 131
+Epoch: 122, test F1: 0.7904, ACC: 0.8833, AUROC: 0.9327, AUPRC: 0.8790, TP: 132
+Epoch: 123, Train Loss: 4.787007, F1: 0.8933
+Epoch: 123, Valid Loss: 7.803622, F1: 0.7604, TP: 146
+Epoch: 123, test F1: 0.7500, ACC: 0.8367, AUROC: 0.9281, AUPRC: 0.8731, TP: 147
+Epoch: 124, Train Loss: 5.110102, F1: 0.8704
+Epoch: 124, Valid Loss: 7.357798, F1: 0.8000, TP: 130
+Epoch: 124, test F1: 0.7964, ACC: 0.8883, AUROC: 0.9320, AUPRC: 0.8776, TP: 131
+Epoch: 125, Train Loss: 4.735193, F1: 0.8972
+Epoch: 125, Valid Loss: 7.885938, F1: 0.7547, TP: 140
+Epoch: 125, test F1: 0.7738, ACC: 0.8617, AUROC: 0.9264, AUPRC: 0.8724, TP: 142
+Epoch: 126, Train Loss: 5.043089, F1: 0.8940
+Epoch: 126, Valid Loss: 7.386834, F1: 0.7988, TP: 133
+Epoch: 126, test F1: 0.7821, ACC: 0.8783, AUROC: 0.9332, AUPRC: 0.8798, TP: 131
+Epoch: 127, Train Loss: 4.583072, F1: 0.9084
+Epoch: 127, Valid Loss: 7.629969, F1: 0.7520, TP: 138
+Epoch: 127, test F1: 0.7684, ACC: 0.8583, AUROC: 0.9267, AUPRC: 0.8727, TP: 141
+Epoch: 128, Train Loss: 4.866074, F1: 0.9033
+Epoch: 128, Valid Loss: 7.414088, F1: 0.8012, TP: 133
+Epoch: 128, test F1: 0.7725, ACC: 0.8733, AUROC: 0.9315, AUPRC: 0.8776, TP: 129
+Epoch: 129, Train Loss: 4.614122, F1: 0.9178
+Epoch: 129, Valid Loss: 7.656917, F1: 0.7562, TP: 138
+Epoch: 129, test F1: 0.7663, ACC: 0.8567, AUROC: 0.9275, AUPRC: 0.8739, TP: 141
+Epoch: 130, Train Loss: 4.773063, F1: 0.9081
+Epoch: 130, Valid Loss: 7.465861, F1: 0.7893, TP: 133
+Epoch: 130, test F1: 0.7733, ACC: 0.8700, AUROC: 0.9300, AUPRC: 0.8760, TP: 133
+Epoch: 131, Train Loss: 4.564364, F1: 0.9126
+Epoch: 131, Valid Loss: 7.708703, F1: 0.7760, TP: 142
+Epoch: 131, test F1: 0.7675, ACC: 0.8617, AUROC: 0.9286, AUPRC: 0.8746, TP: 137
+Epoch: 132, Train Loss: 4.763389, F1: 0.9183
+Epoch: 132, Valid Loss: 7.448109, F1: 0.7914, TP: 129
+Epoch: 132, test F1: 0.7805, ACC: 0.8800, AUROC: 0.9295, AUPRC: 0.8763, TP: 128
+Epoch: 133, Train Loss: 4.456881, F1: 0.9253
+Epoch: 133, Valid Loss: 7.832740, F1: 0.7701, TP: 134
+Epoch: 133, test F1: 0.7688, ACC: 0.8667, AUROC: 0.9245, AUPRC: 0.8702, TP: 133
+Epoch: 134, Train Loss: 4.653012, F1: 0.9202
+Epoch: 134, Valid Loss: 7.367285, F1: 0.7907, TP: 136
+Epoch: 134, test F1: 0.7718, ACC: 0.8650, AUROC: 0.9322, AUPRC: 0.8792, TP: 137
+Epoch: 135, Train Loss: 4.492876, F1: 0.9232
+Epoch: 135, Valid Loss: 7.715877, F1: 0.7781, TP: 135
+Epoch: 135, test F1: 0.7794, ACC: 0.8717, AUROC: 0.9280, AUPRC: 0.8751, TP: 136
+Epoch: 136, Train Loss: 4.546191, F1: 0.9332
+Epoch: 136, Valid Loss: 7.375024, F1: 0.7834, TP: 132
+Epoch: 136, test F1: 0.7674, ACC: 0.8667, AUROC: 0.9318, AUPRC: 0.8795, TP: 132
+Epoch: 137, Train Loss: 4.371615, F1: 0.9304
+Epoch: 137, Valid Loss: 7.686657, F1: 0.7851, TP: 137
+Epoch: 137, test F1: 0.7718, ACC: 0.8650, AUROC: 0.9294, AUPRC: 0.8756, TP: 137
+Epoch: 138, Train Loss: 4.480818, F1: 0.9440
+Epoch: 138, Valid Loss: 7.453832, F1: 0.7929, TP: 134
+Epoch: 138, test F1: 0.7746, ACC: 0.8700, AUROC: 0.9336, AUPRC: 0.8807, TP: 134
+Epoch: 139, Train Loss: 4.333790, F1: 0.9264
+Epoch: 139, Valid Loss: 7.611798, F1: 0.7756, TP: 140
+Epoch: 139, test F1: 0.7705, ACC: 0.8600, AUROC: 0.9275, AUPRC: 0.8727, TP: 141
+Epoch: 140, Train Loss: 4.478699, F1: 0.9348
+Epoch: 140, Valid Loss: 7.420772, F1: 0.7953, TP: 134
+Epoch: 140, test F1: 0.7710, ACC: 0.8683, AUROC: 0.9310, AUPRC: 0.8784, TP: 133
+Epoch: 141, Train Loss: 4.354791, F1: 0.9280
+Epoch: 141, Valid Loss: 7.613067, F1: 0.7735, TP: 140
+Epoch: 141, test F1: 0.7717, ACC: 0.8600, AUROC: 0.9294, AUPRC: 0.8759, TP: 142
+Epoch: 142, Train Loss: 4.421598, F1: 0.9361
+Epoch: 142, Valid Loss: 7.426053, F1: 0.7940, TP: 133
+Epoch: 142, test F1: 0.7778, ACC: 0.8733, AUROC: 0.9315, AUPRC: 0.8785, TP: 133
+Epoch: 143, Train Loss: 4.303633, F1: 0.9324
+Epoch: 143, Valid Loss: 7.697040, F1: 0.7919, TP: 137
+Epoch: 143, test F1: 0.7759, ACC: 0.8700, AUROC: 0.9298, AUPRC: 0.8763, TP: 135
+Epoch: 144, Train Loss: 4.414058, F1: 0.9371
+Epoch: 144, Valid Loss: 7.525655, F1: 0.7849, TP: 135
+Epoch: 144, test F1: 0.7765, ACC: 0.8667, AUROC: 0.9313, AUPRC: 0.8768, TP: 139
+Epoch: 145, Train Loss: 4.303214, F1: 0.9397
+Epoch: 145, Valid Loss: 7.690089, F1: 0.7791, TP: 134
+Epoch: 145, test F1: 0.7849, ACC: 0.8767, AUROC: 0.9294, AUPRC: 0.8755, TP: 135
+Epoch: 146, Train Loss: 4.320415, F1: 0.9395
+Epoch: 146, Valid Loss: 7.570308, F1: 0.7836, TP: 134
+Epoch: 146, test F1: 0.7635, ACC: 0.8617, AUROC: 0.9311, AUPRC: 0.8766, TP: 134
+Epoch: 147, Train Loss: 4.268695, F1: 0.9451
+Epoch: 147, Valid Loss: 7.649168, F1: 0.7907, TP: 136
+Epoch: 147, test F1: 0.7841, ACC: 0.8733, AUROC: 0.9297, AUPRC: 0.8750, TP: 138
+Epoch: 148, Train Loss: 4.276498, F1: 0.9459
+Epoch: 148, Valid Loss: 7.533819, F1: 0.7907, TP: 136
+Epoch: 148, test F1: 0.7771, ACC: 0.8700, AUROC: 0.9334, AUPRC: 0.8790, TP: 136
+Epoch: 149, Train Loss: 4.236240, F1: 0.9432
+Epoch: 149, Valid Loss: 7.598383, F1: 0.7861, TP: 136
+Epoch: 149, test F1: 0.7744, ACC: 0.8650, AUROC: 0.9290, AUPRC: 0.8751, TP: 139
+Epoch: 150, Train Loss: 4.269398, F1: 0.9453
+Epoch: 150, Valid Loss: 7.566024, F1: 0.7872, TP: 135
+Epoch: 150, test F1: 0.7829, ACC: 0.8733, AUROC: 0.9310, AUPRC: 0.8778, TP: 137
+Epoch: 151, Train Loss: 4.223885, F1: 0.9522
+Epoch: 151, Valid Loss: 7.674382, F1: 0.7976, TP: 134
+Epoch: 151, test F1: 0.7738, ACC: 0.8733, AUROC: 0.9307, AUPRC: 0.8766, TP: 130
+Epoch: 152, Train Loss: 4.196585, F1: 0.9348
+Epoch: 152, Valid Loss: 7.610628, F1: 0.7874, TP: 137
+Epoch: 152, test F1: 0.7775, ACC: 0.8683, AUROC: 0.9303, AUPRC: 0.8762, TP: 138
+Epoch: 153, Train Loss: 4.230054, F1: 0.9428
+Epoch: 153, Valid Loss: 7.654566, F1: 0.7849, TP: 135
+Epoch: 153, test F1: 0.7896, ACC: 0.8783, AUROC: 0.9300, AUPRC: 0.8766, TP: 137
+Epoch: 154, Train Loss: 4.179032, F1: 0.9392
+Epoch: 154, Valid Loss: 7.725846, F1: 0.7870, TP: 133
+Epoch: 154, test F1: 0.7768, ACC: 0.8717, AUROC: 0.9298, AUPRC: 0.8753, TP: 134
+Epoch: 155, Train Loss: 4.220059, F1: 0.9488
+Epoch: 155, Valid Loss: 7.654377, F1: 0.7941, TP: 135
+Epoch: 155, test F1: 0.7784, ACC: 0.8700, AUROC: 0.9304, AUPRC: 0.8771, TP: 137
+Epoch: 156, Train Loss: 4.149012, F1: 0.9397
+Epoch: 156, Valid Loss: 7.740600, F1: 0.7872, TP: 135
+Epoch: 156, test F1: 0.7886, ACC: 0.8767, AUROC: 0.9308, AUPRC: 0.8764, TP: 138
+Epoch: 157, Train Loss: 4.109678, F1: 0.9435
+Epoch: 157, Valid Loss: 7.714584, F1: 0.7761, TP: 130
+Epoch: 157, test F1: 0.7813, ACC: 0.8750, AUROC: 0.9302, AUPRC: 0.8756, TP: 134
+Epoch: 158, Train Loss: 4.169401, F1: 0.9399
+Epoch: 158, Valid Loss: 7.614977, F1: 0.7836, TP: 134
+Epoch: 158, test F1: 0.7762, ACC: 0.8683, AUROC: 0.9292, AUPRC: 0.8738, TP: 137
+Epoch: 159, Train Loss: 4.149322, F1: 0.9461
+Epoch: 159, Valid Loss: 7.789023, F1: 0.7798, TP: 131
+Epoch: 159, test F1: 0.7697, ACC: 0.8683, AUROC: 0.9276, AUPRC: 0.8720, TP: 132
+Epoch: 160, Train Loss: 4.085968, F1: 0.9464
+Epoch: 160, Valid Loss: 7.624091, F1: 0.7930, TP: 136
+Epoch: 160, test F1: 0.7723, ACC: 0.8683, AUROC: 0.9303, AUPRC: 0.8756, TP: 134
+Epoch: 161, Train Loss: 4.052596, F1: 0.9500
+Epoch: 161, Valid Loss: 7.867279, F1: 0.7857, TP: 132
+Epoch: 161, test F1: 0.7697, ACC: 0.8683, AUROC: 0.9274, AUPRC: 0.8715, TP: 132
+Epoch: 162, Train Loss: 4.079817, F1: 0.9501
+Epoch: 162, Valid Loss: 7.719001, F1: 0.7859, TP: 134
+Epoch: 162, test F1: 0.7809, ACC: 0.8700, AUROC: 0.9297, AUPRC: 0.8734, TP: 139
+Epoch: 163, Train Loss: 4.037956, F1: 0.9474
+Epoch: 163, Valid Loss: 7.757785, F1: 0.7893, TP: 133
+Epoch: 163, test F1: 0.7697, ACC: 0.8683, AUROC: 0.9268, AUPRC: 0.8708, TP: 132
+Epoch: 164, Train Loss: 4.052464, F1: 0.9543
+Epoch: 164, Valid Loss: 7.795578, F1: 0.7893, TP: 133
+Epoch: 164, test F1: 0.7771, ACC: 0.8700, AUROC: 0.9287, AUPRC: 0.8731, TP: 136
+Epoch: 165, Train Loss: 4.014284, F1: 0.9513
+Epoch: 165, Valid Loss: 7.763136, F1: 0.7917, TP: 133
+Epoch: 165, test F1: 0.7751, ACC: 0.8733, AUROC: 0.9288, AUPRC: 0.8734, TP: 131
+Epoch: 166, Train Loss: 4.012207, F1: 0.9502
+Epoch: 166, Valid Loss: 7.696762, F1: 0.7893, TP: 133
+Epoch: 166, test F1: 0.7688, ACC: 0.8667, AUROC: 0.9292, AUPRC: 0.8738, TP: 133
+Epoch: 167, Train Loss: 4.014920, F1: 0.9429
+Epoch: 167, Valid Loss: 7.883214, F1: 0.7751, TP: 131
+Epoch: 167, test F1: 0.7872, ACC: 0.8783, AUROC: 0.9287, AUPRC: 0.8749, TP: 135
+Epoch: 168, Train Loss: 4.041671, F1: 0.9500
+Epoch: 168, Valid Loss: 7.735889, F1: 0.7849, TP: 135
+Epoch: 168, test F1: 0.7821, ACC: 0.8700, AUROC: 0.9294, AUPRC: 0.8748, TP: 140
+early stop: 51epoch168
+best result in model:ASER
+Epoch: 116
+
+best train:
+F1: 0.8875, 准确率: 0.9294, AUC: 0.9899, AUPRC: 0.9759
+
+best valid:
+F1: 0.8073, 准确率: 0.8948, AUC: 0.9331, AUPRC: 0.8683
+
+best test:
+F1: 0.7939, 准确率: 0.8867, AUC: 0.9329, AUPRC: 0.8790
+best matrix: [[401  28]
+ [ 40 131]]
